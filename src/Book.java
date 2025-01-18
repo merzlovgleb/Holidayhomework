@@ -1,4 +1,4 @@
-public class Book {
+ public class Book implements LibraryMain.Printable {
     private String title;
     private String author;
     private int year;
@@ -32,8 +32,18 @@ public class Book {
             String title = parts[0];
             String author = parts[1];
             int year = Integer.parseInt(parts[2]);
-            return new Book(title, author, year);
+            return new Book(title, author, year) {
+                @Override
+                public void printInfo() {
+
+                }
+            };
         }
         return null;
     }
-}
+
+     @Override
+     public void printInfo() {
+
+     }
+ }
