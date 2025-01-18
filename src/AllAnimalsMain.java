@@ -19,7 +19,7 @@ public class AllAnimalsMain {
         zoo.makeAllAnimalsSound();
 
 
-        zoo.removeAnimal("Buddy");
+        zoo.removeAnimal("Шарик");
 
 
         zoo.printAllAnimals();
